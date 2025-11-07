@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #1f2f5b;
+  --brand-hover: #2b3c73;
+  --hover-soft: #e9eef7;
+}
+
+html, body, #__next {
+  height: 100%;
+}
